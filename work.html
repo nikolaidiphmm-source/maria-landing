@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Maria Nikolaidi</title>
+  <meta name="description" content="Selected photographic projects by Maria Nikolaidi.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <a class="logo" href="index.html">Maria Nikolaidi</a>
+        <ul class="menu">
+          <li><a href="about.html">About</a></li>
+          <li><a href="work.html">Projects</a></li>
+          <li><a href="services.html">Personal Work</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero" style="min-height: 60vh; padding-top: 6rem;">
+      <div class="container hero-inner" style="grid-template-columns: 1fr; gap: 2rem;">
+        <div>
+          <p class="eyebrow">Selected Work</p>
+          <h1>Projects and editorial photography.</h1>
+          <p>Discover a selection of Maria’s still life and editorial fashion work, where composition, light, and material speak together.</p>
+          <div class="cta-group">
+            <a class="btn btn-primary" href="contact.html">Book a Shoot</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section>
+      <div class="container">
+        <div class="grid portfolio-grid">
+          <article class="card">
+            <img class="work-image" src="images/work1.jpg" alt="Work project 1">
+          </article>
+          <article class="card">
+            <img class="work-image" src="images/work2.jpg" alt="Work project 2">
+          </article>
+          <article class="card">
+            <img class="work-image" src="images/work3.jpg" alt="Work project 3">
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="container">
+      <p class="copyright-text">© <span id="year"></span> Maria Nikolaidi. All rights reserved.</p>
+    </div>
+  </footer>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
